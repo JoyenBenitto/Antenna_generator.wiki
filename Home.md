@@ -1,12 +1,26 @@
-```
-  /$$$$$$            /$$                                                /$$$$$$                                               /$$                      
- /$$__  $$          | $$                                               /$$__  $$                                             | $$                      
-| $$  \ $$/$$$$$$$ /$$$$$$   /$$$$$$ /$$$$$$$ /$$$$$$$  /$$$$$$       | $$  \__/ /$$$$$$ /$$$$$$$  /$$$$$$  /$$$$$$ /$$$$$$ /$$$$$$   /$$$$$$  /$$$$$$ 
-| $$$$$$$| $$__  $|_  $$_/  /$$__  $| $$__  $| $$__  $$|____  $$      | $$ /$$$$/$$__  $| $$__  $$/$$__  $$/$$__  $|____  $|_  $$_/  /$$__  $$/$$__  $$
-| $$__  $| $$  \ $$ | $$   | $$$$$$$| $$  \ $| $$  \ $$ /$$$$$$$      | $$|_  $| $$$$$$$| $$  \ $| $$$$$$$| $$  \__//$$$$$$$ | $$   | $$  \ $| $$  \__/
-| $$  | $| $$  | $$ | $$ /$| $$_____| $$  | $| $$  | $$/$$__  $$      | $$  \ $| $$_____| $$  | $| $$_____| $$     /$$__  $$ | $$ /$| $$  | $| $$      
-| $$  | $| $$  | $$ |  $$$$|  $$$$$$| $$  | $| $$  | $|  $$$$$$$      |  $$$$$$|  $$$$$$| $$  | $|  $$$$$$| $$    |  $$$$$$$ |  $$$$|  $$$$$$| $$      
-|__/  |__|__/  |__/  \___/  \_______|__/  |__|__/  |__/\_______/       \______/ \_______|__/  |__/\_______|__/     \_______/  \___/  \______/|__/  
-```
-                                                                                                                                                       
-                                             
+# Antenna Generator: User Guide
+Table of Contents
+
+    [Introduction]()
+        1.1 [About Antenna Generator]()
+        1.2 [Key Features]()
+    [Installation]()
+        2.1 [System Requirements]()
+        2.2 [Installation Steps]()
+    [Getting Started]()
+        3.1 [Basic Usage]()
+        3.2 [Generating a Microstrip Patch Antenna]()
+        3.3 [Antenna Optimizations](
+            3.3.1 [Cutouts]()
+            3.3.2 [Slots]()
+            3.3.3 [L Slot]()
+    [Advanced Options]()
+        4.1 [Customizing Antenna Parameters]()
+        4.2 [Mesh Settings]()
+        4.3 [Simulation Parameters]()
+    [Troubleshooting]()
+        5.1 [Common Issues and Solutions]()
+    [Frequently Asked Questions (FAQ)]()
+    [Support and Community]()
+    [Contributing to Antenna Generator]()
+    [License]()
